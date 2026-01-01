@@ -1,0 +1,25 @@
+# Maven
+/target/
+/.m2/repository/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IDEs
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Build
+bin/
+target/
+.mvn/wrapper/maven-wrapper.jar
